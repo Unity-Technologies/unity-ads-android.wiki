@@ -50,9 +50,9 @@ if (UnityAds.isReady()) {
 }
 ```
 
-See [Unity Ads iOS API reference](sdk_ios_api_reference.md) for more information on the API, e.g. showing ads for different placements and refer to [the example application](https://github.com/Unity-Technologies/unity-ads-ios/blob/master/UnityAdsExample/ViewController.swift) for an example on how to implement the Unity Ads SDK into your iOS project.
+See [Unity Ads iOS API reference](sdk_ios_api_reference) for more information on the API, e.g. showing ads for different placements and refer to [the example application](https://github.com/Unity-Technologies/unity-ads-ios/blob/master/UnityAdsExample/ViewController.swift) for an example on how to implement the Unity Ads SDK into your iOS project.
 
 Some advanced use cases are handled with Unity Ads 2.0 metadata framework. There are specific guides on how to use them.
 
-* [Guide for Server-to-Server (S2S) Redeem callbacks](sdk_metadata_s2s_callbacks.md)
-* [Guide for mediation adapters](sdk_metadata_mediation.md)
+* [Guide for Server-to-Server (S2S) Redeem callbacks](sdk_metadata_s2s_callbacks)
+* [Guide for mediation adapters](sdk_metadata_mediation)

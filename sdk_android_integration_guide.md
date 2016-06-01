@@ -28,9 +28,9 @@ if (UnityAds.isReady()) {
 }
 ```
 
-See [Unity Ads Android API reference](sdk_android_api_reference.md) for more information on the API, e.g. showing ads for different placements and refer to [the example application](https://github.com/Unity-Technologies/unity-ads-android/blob/master/app/src/main/java/com/unity3d/ads/example/UnityAdsExample.java) for an example on how to implement the Unity Ads SDK into your project.
+See [Unity Ads Android API reference](sdk_android_api_reference) for more information on the API, e.g. showing ads for different placements and refer to [the example application](https://github.com/Unity-Technologies/unity-ads-android/blob/master/app/src/main/java/com/unity3d/ads/example/UnityAdsExample.java) for an example on how to implement the Unity Ads SDK into your project.
 
 Some advanced use cases are handled with Unity Ads 2.0 metadata framework. There are specific guides on how to use them.
 
-* [Guide for Server-to-Server (S2S) Redeem callbacks](sdk_metadata_s2s_callbacks.md)
-* [Guide for mediation adapters](sdk_metadata_mediation.md)
+* [Guide for Server-to-Server (S2S) Redeem callbacks](sdk_metadata_s2s_callbacks)
+* [Guide for mediation adapters](sdk_metadata_mediation)

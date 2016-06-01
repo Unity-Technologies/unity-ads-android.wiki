@@ -56,13 +56,13 @@ Unity Ads admin tools.
 
 Get current state of default placement. If kUnityAdsPlacementStateReady,
 default placement is ready to show ads. Other states give detailed reasons why
-placement is not ready. See [Unity Ads PlacementStates](sdk_ios_api_placementstates.md)
+placement is not ready. See [Unity Ads PlacementStates](sdk_ios_api_placementstates)
 
 #### (UnityAdsPlacementState)getPlacementStateWithPlacementId:(NSString *)placementId
 
 Get current state of a placement. Placement ID is defined in Unity Ads admin
 tools. If kUnityAdsPlacementStateReady, placement is ready to show ads. Other
-states give detailed reasons why placement is not ready. See [Unity Ads PlacementStates](sdk_ios_api_placementstates.md)
+states give detailed reasons why placement is not ready. See [Unity Ads PlacementStates](sdk_ios_api_placementstates)
 
 #### (BOOL)isInitialized
 
@@ -98,5 +98,5 @@ Method | Explanation
 --- | ---
 (void)unityAdsReady:(NSString *)placementId | Callback that tells placement is ready to show ads. After this callback you can call UnityAds.show method for this placement.
 (void)unityAdsDidStart:(NSString *)placementId | Callback for a successful start of advertisement after Unity Ads show method. If there are errors in advertisement start, Unity Ads might never call this method. Instead Unity Ads will directly call unityAdsDidFinish with error status.
-(void)unityAdsDidFinish:(NSString *)placementId withFinishState:(UnityAdsFinishState)state | Callback after advertisement has closed. Each call to Unity Ads show method is guaranteed to give this callback even in all failure scenarios. See [Unity Ads FinishStates](sdk_ios_api_finishstates.md)
-(void)unityAdsDidError:(UnityAdsError)error withMessage:(NSString *)message | Callback for different errors in Unity Ads. All errors will be logged but this method can be used as additional debugging aid. This callback can also be used for collecting statistics from different error scenarios. See [Unity Ads Errors](sdk_ios_api_errors.md)
+(void)unityAdsDidFinish:(NSString *)placementId withFinishState:(UnityAdsFinishState)state | Callback after advertisement has closed. Each call to Unity Ads show method is guaranteed to give this callback even in all failure scenarios. See [Unity Ads FinishStates](sdk_ios_api_finishstates)
+(void)unityAdsDidError:(UnityAdsError)error withMessage:(NSString *)message | Callback for different errors in Unity Ads. All errors will be logged but this method can be used as additional debugging aid. This callback can also be used for collecting statistics from different error scenarios. See [Unity Ads Errors](sdk_ios_api_errors)

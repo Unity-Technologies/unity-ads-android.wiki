@@ -58,14 +58,14 @@ admin tools.
 
 Get current state of default placement. If PlacementState.READY, default
 placement is ready to show ads. Other states give detailed reasons why
-placement is not ready. See [Unity Ads PlacementStates](sdk_android_api_placementstates.md)
+placement is not ready. See [Unity Ads PlacementStates](sdk_android_api_placementstates)
 
 #### PlacementState getPlacementState(String placementId)
 
 Get current state of a placement. Placement ID is defined in Unity Ads
 admin tools. If PlacementState.READY, placement is ready to show ads.
 Other states give detailed reasons why placement is not ready. See
-[Unity Ads PlacementStates](sdk_android_api_placementstates.md)
+[Unity Ads PlacementStates](sdk_android_api_placementstates)
 
 #### boolean isInitialized()
 
@@ -101,5 +101,5 @@ Method | Explanation
 --- | ---
 void onUnityAdsReady(String placementId) | Callback that tells placement is ready to show ads. After this callback you can call UnityAds.show method for this placement.
 void onUnityAdsStart(String placementId) | Callback for a successful start of advertisement after UnityAds.show. If there are errors in advertisement start, Unity Ads might never call this method. Instead Unity Ads will directly call onUnityAdsFinish with error status.
-void onUnityAdsFinish(String placementId, UnityAds.FinishState result) | Callback after advertisement has closed. Each call to UnityAds.show is guaranteed to give this callback even in all failure scenarios. See [Unity Ads FinishStates](sdk_android_api_finishstates.md)
-void onUnityAdsError(UnityAds.UnityAdsError error, String message) | Callback for different errors in Unity Ads. All errors will be logged but this method can be used as additional debugging aid. This callback can also be used for collecting statistics from different error scenarios. See [Unity Ads Errors](sdk_android_api_errors.md)
+void onUnityAdsFinish(String placementId, UnityAds.FinishState result) | Callback after advertisement has closed. Each call to UnityAds.show is guaranteed to give this callback even in all failure scenarios. See [Unity Ads FinishStates](sdk_android_api_finishstates)
+void onUnityAdsError(UnityAds.UnityAdsError error, String message) | Callback for different errors in Unity Ads. All errors will be logged but this method can be used as additional debugging aid. This callback can also be used for collecting statistics from different error scenarios. See [Unity Ads Errors](sdk_android_api_errors)

@@ -21,10 +21,10 @@ to the platform you are using. The following topics are currently available.
 
 ### Android integration
 
-* [Integration Guide for Android](sdk_android_integration_guide.md)
-* [Unity Ads Android API reference](sdk_android_api_reference.md)
+* [Integration Guide for Android](sdk_android_integration_guide)
+* [Unity Ads Android API reference](sdk_android_api_reference)
 
 ### iOS integration
 
-* [Integration Guide for iOS](sdk_ios_integration_guide.md)
-* [Unity Ads iOS API reference](sdk_ios_api_reference.md)
+* [Integration Guide for iOS](sdk_ios_integration_guide)
+* [Unity Ads iOS API reference](sdk_ios_api_reference)
