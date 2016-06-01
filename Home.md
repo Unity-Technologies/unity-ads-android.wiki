@@ -15,7 +15,7 @@ to the platform you are using. The following topics are currently available.
 * Click "Create Project" and enter project name
 * Select platforms for game (Android/iOS)
 * You now have game id generated for the selected platforms, which can be used in your game:  
-  ![image](ads_dashboard_project.png)
+  ![image](https://raw.githubusercontent.com/wiki/Unity-Technologies/unity-ads-android/ads_dashboard_project.png)
 * Optionally configure placements for each platform, for use in actual integration
 
 
